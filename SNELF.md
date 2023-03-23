@@ -20,8 +20,6 @@ O sistema está dividido como explicado abaixo:
 1. Backend (Python)
    
 2. Frontend (NodeJS)
-   
-
 ## Uso
 :warning: Recomenda-se utilizar o Ubuntu para a correta execução das dependências do projeto :warning:
 
@@ -50,8 +48,7 @@ O sistema está dividido como explicado abaixo:
 ##### 8.3 Criar arquivo .env
     - Criar arquivo .env, na pasta snelf-frontend
     - Criar a seguinte variável de ambiente: WDS_SOCKET_PORT=3001
-##### 8.4 Acessar o site
-    Acessar localhost:3001, de modo a acessar a página inicial do Snelf
+##### 8.4 Acessar localhost:3001, de modo a acessar a página inicial do Snelf
 
 ### Acesso ao sistema
 Caso seja seu primeiro acesso ao sistema, seguir todos os passos desta seção.
@@ -62,63 +59,31 @@ Caso seja seu primeiro acesso ao sistema, seguir todos os passos desta seção.
 - Após feito o upload, clicar no botão "IMPORTAR"
 
 ### Funcionalidades do Sistema
+##### 9.2 Treinar o modelo, para clusterização de classes de medicamentos
+- Após realizada a importação do csv, acessar a opção "Atualizar Treinamento do Modelo"
+- Clicar no botão "TREINAR MODELO"
+
+##### 9.3 Pesquisar transações
+- Acessar a opção "Buscar Produtos"
+- Selecionar o modo de busca (Produto ou CLEAN)
+- Inserir o nome do produto ou clean (as buscas podem conter strings parciais)
+- O usuário pode baixar os resultados como PDF ou Excel, visualizar transações passadas para os medicamentos, as principais estatísticas das transações retornadas e um gráfico box-plot considerando os preços praticados para as transações retornadas
 
 
+#### Parar o docker compose:
+Para parar o container, basta rodar o comando 'sudo docker-compose stop'
+
+## Processo de desenvolvimento
+Estamos uilizando a funcionalidade de Projects do GitHub ([Link](https://github.com/users/GratzJulia/projects/1)) para a realização da gestão do quadro Kanban/Scrum
+
+Referências:
 
 
-
-
-
-
-## Development
-
-This project uses [GitFlow](http://danielkummer.github.io/git-flow-cheatsheet/) workflow and extension:
-
-- Start your new feature: Create a new branch based on develop named ``feature/<feature name>``
-- Developing your feature: Commit your code following semantic commit messages
-- Finish your feature: Open a Pull request from your feature branch to develop
-
-This project also uses [Semantic Commit Messages](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716):
-
-See how a minor change to your commit message style can make you a better programmer.
-
-Format: `<type>(<scope>): <subject>`
-
-`<scope>` is optional
-
-### Example
-
-```
-feat: add hat wobble
-^--^  ^------------^
-|     |
-|     +-> Summary in present tense.
-|
-+-------> Type: chore, docs, feat, fix, refactor, style, or test.
-```
-
-More Examples:
-
-- `feat`: (new feature for the user, not a new feature for build script)
-- `fix`: (bug fix for the user, not a fix to a build script)
-- `docs`: (changes to the documentation)
-- `style`: (formatting, missing semi colons, etc; no production code change)
-- `refactor`: (refactoring production code, eg. renaming a variable)
-- `test`: (adding missing tests, refactoring tests; no production code change)
-- `chore`: (updating grunt tasks etc; no production code change)
-
-References:
-
-- https://www.conventionalcommits.org/
-- https://seesparkbox.com/foundry/semantic_commit_messages
-- http://karma-runner.github.io/1.0/dev/git-commit-msg.html
-
-## Credits
-
-Thanks for the open source projects bellow:
+## Creditos
+Agradecimentos aos projetos abaixo:
 
 - [Docker](https://github.com/docker)
-- [NodeJS](https://github.com/nodejs)
+- [ReactJS](https://react.dev/)
 - [Python](https://github.com/python)
 
 
