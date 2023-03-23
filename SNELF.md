@@ -25,11 +25,36 @@ O sistema está dividido como explicado abaixo:
 ## Uso
 :warning: Recomenda-se utilizar o Ubuntu para a correta execução das dependências do projeto :warning:
 
+###
 #### 1. Clonar o projeto em uma pasta de distribuição Linux
 #### 2. Instalar o docker
     Acessar https://docs.docker.com/engine/install/ubuntu/ e seguir o passo-a-passo
 #### 3. Instalar o docker-compose
     Acessar https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04 e seguir o passo-a-passo
+#### 4. Acessar a pasta snelf, após a clonagem do projeto
+    Digitar o comando 'cd snelf' e apertar a tecla Enter
+#### 5. Realizar o build do projeto, a partir do docker-compose.yml
+    sudo docker-compose build
+#### 6. Subir o projeto
+    sudo docker-compose up
+#### 7. Iniciar o projeto
+    sudo docker-compose start
+#### 8. Configurar conexão com o postgres (interface PGADMIN)
+##### 8.2 Criar uma nova conexão no BD, com os seguintes dados:
+    **Host:** localhost
+    **Database:** testejp
+    **Port:** 5432
+    **Username:** testejp
+    **Password:** testejp
+
+##### 8.3 Criar arquivo .env
+    - Criar arquivo .env, na pasta snelf-frontend
+    - Criar a seguinte variável de ambiente: WDS_SOCKET_PORT=3001
+##### 8.4 Acessar o site
+    Acessar localhost:3001, de modo a acessar a página inicial do Snelf
+
+
+
 
 
 
