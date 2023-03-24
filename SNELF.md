@@ -12,11 +12,9 @@
 </p>
 
 ## Sobre
-
 O objetivo da ferramenta é identificar disparidades de valores em compras públicas, bem como possíveis fraudes, com o intuito de auxiliar na tarefa de auditoria de notas fiscais relacionadas a tais compras. A ferramenta permite que seja feito o upload de um arquivo csv, neste caso uma base de dados de medicamentos para o treino de um modelo de classificação que associa medicamentos com nomes de mercado diferentes, porém com a mesma fórmula. Por exemplo, Paracetamol. A mesma fórmula está presente em diversos nomes de mercado para o medicamento, além de essas descrições serem diferentes por serem customizáveis no campo de nota fiscal conforme a farmácia. Quando a base de dados é importada, o modelo classifica cada registro com um código diferente, que relaciona os mesmos medicamentos, que possuam nomes distintos. Podem ser feitas buscas pelo nome do medicamento, que retornam um conjunto de compras de notas fiscais. O sistema permite também a visualização de propriedades estatísticas relacionadas ao conjunto retornado para melhorar a análise. 
 
 O sistema está dividido como explicado abaixo:
-
 1. Backend (Python)
 2. Frontend (ReactJS)
 Aqui temos uma interface gráfica que permite o upload de uma base de dados em csv, clicar em opções para treino do modelo, para importação dessa base de dados,
