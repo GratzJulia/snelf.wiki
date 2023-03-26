@@ -16,26 +16,25 @@ O objetivo da ferramenta é identificar disparidades de valores em compras públ
 
 O sistema está dividido como explicado abaixo:
 1. Backend (Python)
+   Nesta parte pode-se ver a implementação das funcionalidades deste sistema, bem como a interação com o banco de dados.
 2. Frontend (ReactJS)
-Aqui temos uma interface gráfica que permite o upload de uma base de dados em csv, clicar em opções para treino do modelo, para importação dessa base de dados,
+Aqui temos uma interface gráfica que permite o upload de uma base de dados em csv, treino do modelo, importação dessa base de dados, e o upload de um arquivo .csv que será utilizado para o treino do modelo. 
  
 ## Uso
-:warning: Recomenda-se utilizar o Ubuntu para a correta execução das dependências do projeto :warning:
-
 ### Configuração de ambiente
-#### 1. Clonar o projeto em uma pasta de distribuição Linux
+#### 1. Clonar o projeto 
 #### 2. Instalar o docker
-    Acessar https://docs.docker.com/engine/install/ubuntu/ e seguir o passo-a-passo
+    Acessar https://docs.docker.com/engine/install e seguir o passo-a-passo conforme o sistema operacional da máquina.
+    Caso esteja utilizando Linux, os comandos do docker deverão ser precedidos do comando `sudo`.
 #### 3. Instalar o docker-compose
-    Acessar https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04 e seguir o passo-a-passo
 #### 4. Acessar a pasta snelf, após a clonagem do projeto
-    Digitar o comando 'cd snelf' e apertar a tecla Enter
+    Digitar o comando `cd snelf` e apertar a tecla Enter
 #### 5. Realizar o build do projeto, a partir do docker-compose.yml
-    sudo docker-compose build
+     docker-compose build
 #### 6. Subir o projeto
-    sudo docker-compose up
+     docker-compose up
 #### 7. Iniciar o projeto
-    sudo docker-compose start
+     docker-compose start
 #### 8. Configurar conexão com o postgres (interface PGADMIN)
 ##### 8.2 Criar uma nova conexão no BD, com os seguintes dados:
     **Host:** localhost
@@ -46,7 +45,7 @@ Aqui temos uma interface gráfica que permite o upload de uma base de dados em c
 
 ##### 8.3 Criar arquivo .env
     - Criar arquivo .env, na pasta snelf-frontend
-    - Criar a seguinte variável de ambiente: WDS_SOCKET_PORT=3001
+    - Criar a seguinte variável de ambiente: `WDS_SOCKET_PORT=3001`
 ##### 8.4 Acessar localhost:3001, de modo a acessar a página inicial do Snelf
 
 ### Acesso ao sistema
@@ -70,21 +69,20 @@ Caso seja seu primeiro acesso ao sistema, seguir todos os passos desta seção.
 
 
 #### Parar o docker compose:
-Para parar o container, basta rodar o comando 'sudo docker-compose stop'
+Para parar o container, basta rodar o comando 'docker-compose stop'
 
 ## Processo de desenvolvimento
 - Estamos uilizando a funcionalidade de Projects do GitHub ([Link](https://github.com/users/GratzJulia/projects/1)) para a realização da gestão do quadro Kanban/Scrum
-
 - Estamos utilizando o gráfico de gantt para a gestão do tempo do projeto
 - Iremos implementar o uso do recurso GitFlow ao longo do projeto
 - Trabalhamos com o sistema de issues, relacionando cada uma a uma pull request. 
+- Além dos itens acima, estamos utilizando a funcionalidade Wiki para a presente descrição do projeto e detalhamento das atividades desenvolvidas em cada sprint.
 
 Referências:
 https://www.youtube.com/watch?v=_Why5uCCrXc&list=PLlAbYrWSYTiNqugqFFWWsgONJsmc3eMpg
 
 ## Créditos
 Agradecimentos aos projetos abaixo:
-
 - [Docker](https://github.com/docker)
 - [ReactJS](https://react.dev/)
 - [Python](https://github.com/python)
