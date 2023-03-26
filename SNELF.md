@@ -25,10 +25,10 @@ Aqui temos uma interface gráfica que permite o upload de uma base de dados em c
 #### 1. Clonar o projeto 
 #### 2. Instalar o docker
     Acessar https://docs.docker.com/engine/install e seguir o passo-a-passo conforme o sistema operacional da máquina.
-    Caso esteja utilizando Linux, os comandos do docker deverão ser precedidos do comando `sudo`.
+    Caso esteja utilizando Linux, os comandos do docker deverão ser precedidos do comando 'sudo'.
 #### 3. Instalar o docker-compose
 #### 4. Acessar a pasta snelf, após a clonagem do projeto
-    Digitar o comando `cd snelf` e apertar a tecla Enter
+    Digitar o comando 'cd snelf' e apertar a tecla Enter
 #### 5. Realizar o build do projeto, a partir do docker-compose.yml
      docker-compose build
 #### 6. Subir o projeto
@@ -45,7 +45,7 @@ Aqui temos uma interface gráfica que permite o upload de uma base de dados em c
 
 ##### 8.3 Criar arquivo .env
     - Criar arquivo .env, na pasta snelf-frontend
-    - Criar a seguinte variável de ambiente: `WDS_SOCKET_PORT=3001`
+    - Criar a seguinte variável de ambiente: 'WDS_SOCKET_PORT=3001'
 ##### 8.4 Acessar localhost:3001, de modo a acessar a página inicial do Snelf
 
 ### Acesso ao sistema
