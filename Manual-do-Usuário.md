@@ -15,3 +15,6 @@ Ao clicar no botão "Buscar", um ícone aparecerá na tela enquanto a tabela de 
 Após aparecer a tabela com os resultados, ela estará paginada e é possível escolher a quantidade de linhas por página, é possível ordenar as linhas ao clicar na setinha pra cima e para baixo que está presente no header de cada uma das colunas e também é possível selecionar linhas específicas ou selecionar todas as linhas de uma vez. Este resultado presente na tabela pode ser exportado em formato PDF ou EXCEL ao clicar nos botões de download. Logo ao lado da aba 'Lista de Compras', há outras 2 abas onde é possível ver a Média, Moda e Mediana dos resultados encontrados (Dados da Variável Preço) e o gráfico da disparidade dos preços (Gráfico Plot de Preço).
 
 ## Importar Base de Dados de Transações
+Esta é a primeira tela utilizada ao se usar o Snelf pela primeira vez. Nela é importado um arquivo .csv pelo botão 'Upload csv', que preenche o banco de dados com aquela instância. Ao clicar em 'Importar', um ícone aparecerá na tela enquanto os dados são inseridos. Esse processo demora de 5 a 10 minutos dependendo do tamanho do arquivo e do ambiente utilizado, favor esperar a mensagem de sucesso ou erro aparecer na barra superior da tela. Após a primeira importação realizada com sucesso, já é possível realiar a busca de produtos na tela de busca.
+
+## Treinamento do Modelo
