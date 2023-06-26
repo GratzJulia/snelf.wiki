@@ -72,3 +72,48 @@ saida_string = saida.decode('utf-8')
 
 Nas quais, as variáveis recebem dados do processo de treinamento em execução no docker. Por fim, a arquitetura da aplicação é expressa na Figura 1. 
 
+**Figuras**
+<br>
+Figura 1 - Arquitetura da aplicação. Fonte: Elaboração própria.
+<br>
+![Figura 1](https://github.com/GratzJulia/snelf/blob/main/prints_snelf_manual_dev/Figura1.png)
+<br>
+<br>
+Figura 2 – Arquitetura da aplicação. Fonte: Elaboração própria. 
+<br>
+![Figura 2](https://github.com/GratzJulia/snelf/blob/main/prints_snelf_manual_dev/Figura2.png)
+<br>
+<br>
+Figura 3 – Busca.js - parte da renderização da Tela. Fonte: elaboração própria.
+<br>
+![Figura 3](https://github.com/GratzJulia/snelf/blob/main/prints_snelf_manual_dev/Figura3.png)
+<br>
+<br>
+Figura 4 – Ação onClick do botão de busca que realiza o retorno dos resultados a partir do endpoint especificado. Fonte: Elaboração própria. 
+<br>
+![Figura 4](https://github.com/GratzJulia/snelf/blob/main/prints_snelf_manual_dev/Figura4.png)
+<br>
+<br>
+Figura 5 – Chamada ao endpoint de status. Fonte: Elaboração própria.
+<br>
+![Figura 5](https://github.com/GratzJulia/snelf/blob/main/prints_snelf_manual_dev/Figura5.png)
+<br>
+<br>
+Figura 6 - Obtenção do status do treinamento 
+<br>
+![Figura 6](https://github.com/GratzJulia/snelf/blob/main/prints_snelf_manual_dev/Figura6.png)
+<br>
+<br>
+Figura 7 - Exibição do status atualizado
+<br>
+![Figura 7](https://github.com/GratzJulia/snelf/blob/main/prints_snelf_manual_dev/Figura7.png)
+<br>
+<br>
+Figura 8 – Exemplo de etapa do pipeline no controle de treinamento 
+<br>
+![Figura 8](https://github.com/GratzJulia/snelf/blob/main/prints_snelf_manual_dev/Figura8.png)
+
+
+
+ 
+
