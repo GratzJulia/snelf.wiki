@@ -22,7 +22,7 @@ Depois da importação da base de dados ter finalizado com sucesso, pode ser ini
 
 Sobre esse monitoramento de status:
 - atualmente só há 2 status: STOPPED e RUNNING.
-- a data e hora apresentada é a data e hora em que aquele status foi finalizado.
+- a data e hora apresentada é a data e hora em que aquele status ocorreu.
 - após a data e hora, a descrição contém o nome da última etapa de treinamento que iniciou ou que finalizou.
 
 Sendo assim, há 3 botões nesta tela:
